@@ -1,0 +1,17 @@
+# Virtual Environment
+edge_env/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Large Datasets (Uncomment if you want to ignore data)
+# data/
+# Test/
+# Validation/
